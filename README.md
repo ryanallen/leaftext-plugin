@@ -1,6 +1,8 @@
 # Leaftext plugin
 
-Lets your coding agent read, edit, check, tick and save the documents open in [Leaftext](https://leaftext.com), and write Markdown Leaftext draws. It adds one skill and one tool server, `leaftext --mcp`, which the installed app answers. It changes nothing else about your agent.
+Lets your coding agent read, edit, check, tick and save the documents open in [Leaftext](https://leaftext.com), and write Markdown Leaftext draws. It adds one skill and one tool server, `leaftext --mcp`, which the installed app answers. When an agent connects, Leaftext tells it to use Desktop Control for tasks that need another app. You still choose which window it can use and can press Stop at any time.
+
+Choose **New → Desktop Control** to share one window’s visible labels with the selected agent. Choose guidance to let it mark a control. To let it request clicks or typing, allow control and review each action. Stop ends sharing. On Mac, the label view needs Screen Recording and Accessibility.
 
 Leaftext has to be installed and opened once before the agent starts. On Windows the installer puts the word `leaftext` on your command path; on a Mac, opening Leaftext puts it in `~/.local/bin`. Install Leaftext, open it, install the plugin, then start or restart the agent.
 
